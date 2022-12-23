@@ -1,4 +1,3 @@
-# Make 100% possible on one linked playthrough
 After a full playthrough of Ages-Seasons or Seasons-Ages, even if you put in all the grind, you will still be missing these:
  - **One heart container** in the game you started with
  - **Access to the Hero's Cave** in the game you started with
