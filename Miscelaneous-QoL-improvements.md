@@ -27,19 +27,19 @@ The normal underwater control scheme for 2D Zelda games is DPAD->move slow, A Bu
 Assume you're searching for a soft soil spot on the map. In the current, vanilla Oracles games that means moving the cursor over the map until you find one (shown as a small image in the corner of the screen). Now, assume the map had actual markers for stuff on it, like, for example, a green square for a soft soil spot. You'd no longer need to search it manually, you'd know where it is from one glance at the map. Maps with all the hotspots are found [here](https://gamefaqs.gamespot.com/gbc/472313-the-legend-of-zelda-oracle-of-ages/faqs) (search for jelly_soup's work).
  
 ### Make these transformation rings useful, fun, or at least less broken
-there are several rings for transforming into an Octorock, a Moblin, 8-bit Link, a Subrosian, etc... in the game. However, transformations are poorly done. In transformed state, you can't do anything but walk (no swords, using items, swimming, etc). In some frames (like when leaving a room) you even turn back into the Link sprite. The best way to change this would be fully usable transformations, meaning no bugs, using items, swimming and all.
+There are several rings for transforming into an Octorock, a Moblin, 8-bit Link, a Subrosian, etc... in the game. However, transformations are poorly done. In transformed state, you can't do anything but walk (no swords, using items, swimming, etc). In some frames (like when leaving a room) you even turn back into the Link sprite. The best way to change this would be fully usable transformations, meaning no bugs, using items, swimming and all.
  
 ### Rework the item menu
-items should have a fixed place in the item screen (same as, f.e. in ALttP). It may also make sense to have some way of changing items without entering the item subscreen, f.e. via SELECT + DPAD.
+Items should have a fixed place in the item screen (same as, f.e. in ALttP). It may also make sense to have some way of changing items without entering the item subscreen, f.e. via SELECT + DPAD.
  
 ### Allow to equip *all* rings in the current ring box at the same time
-in the current state, you can only wear one ring at a time, and most players will just choose one (Heart ring lvl-2, for example), and stick with that for almost their whole playthrough. If you could actually equip 3 or 5 rings (with the upgraded ring boxes), that feature would be a lot more useful, and more fun. You could, for example, combine the Heart ring lvl-2, the Maple ring and the Gasha ring. To prevent cheating, bonuses (like damage, defense) should not stack, only using the bonus of the best equipped ring. Some thought needs to be put into handling combinations like the Attack ring lvl-3 with the Defense ring lvl-3 (will they neutralize each other, or will you get the best bonuses from both?).
+In the current state, you can only wear one ring at a time, and most players will just choose one (Heart ring lvl-2, for example), and stick with that for almost their whole playthrough. If you could actually equip 3 or 5 rings (with the upgraded ring boxes), that feature would be a lot more useful, and more fun. You could, for example, combine the Heart ring lvl-2, the Maple ring and the Gasha ring. To prevent cheating, bonuses (like damage, defense) should not stack, only using the bonus of the best equipped ring. Some thought needs to be put into handling combinations like the Attack ring lvl-3 with the Defense ring lvl-3 (will they neutralize each other, or will you get the best bonuses from both?).
  
 ### Additional secrets for game specific equipment
-some equipment items are specific to one of the two games, but it would actually be fun to have them in the other game. Candidates are: Long Hook, Cane of Somaria, Seed Shooter (Ages) and Hyper Slingshot, Magical Boomerang, Roc's Cape (Seasons). These could be brought over via additional secrets.
+Some equipment items are specific to one of the two games, but it would actually be fun to have them in the other game. Candidates are: Long Hook, Cane of Somaria, Seed Shooter (Ages) and Hyper Slingshot, Magical Boomerang, Roc's Cape (Seasons). These could be brought over via additional secrets.
  
 ### Port over the 'triangle force' effect from LA
 With all those rings in the Oracle's games, you can get quite overpowered. It would be nice if an overpowered hit (f.e. when hitting an enemy for more than 2x its hp) would create some visual effect, like the 'triangle force' effect (strong pushback and explosion on impact) in Link's Awakening DX. Note: this effect is also added in LADX when the red robe is worn.
  
 ### Add a boss rush cave
-there's little to do once you are fully geared up in both games. A boss rush cave would allow to put all the new equipment to a test against those bosses.
+There's little to do once you are fully geared up in both games. A boss rush cave would allow to put all the new equipment to a test against those bosses.
