@@ -1,7 +1,7 @@
 The Oracles games make reaching 100% unneccessarily hard. For starters, it's not even possible to see everything and obtain all items and upgrades on one playthrough of a linked game (either Ages-Seasons or Seasons-Ages). This list is about reducing the grinding involved with gaining some of the items and updates.
 
 ### Maple heart piece
-Even if Maple drop's the heart piece (which she rarely does, she will go for it first, and more often than not, outrun you. The drop rate for this needs to be adjusted (suggestion: x4)
+Even if Maple drop's the heart piece (which she rarely does), she will go for it first, and more often than not, outrun you. The drop rate for this needs to be adjusted (suggestion: x4)
  
 ### Gasha heart piece
 Not as bad as the Maple one, but can still be annoying, especially because Gasha seeds are a somewhat limited resource. Suggestion: increase the drop rate by x2.
