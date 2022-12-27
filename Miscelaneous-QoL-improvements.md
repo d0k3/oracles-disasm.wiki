@@ -9,7 +9,9 @@ Same as the Ocarina in ALttP, some way of teleporting to the dungeon entrance (w
  
 ### Add a tree in Goron mountains (Seasons)
 You need to return to this area a lot, so it would be nice if there was a tree that we could teleport to. Other areas are more easily accessible than this one, so it would make sense in this area especially.
- -  **Remove the low health beep** - while the low health beep in general is very annoying, this idea is mainly for consistency with LA Redux.
+
+### Remove the low health beep
+While the low health beep in general is very annoying, this idea is mainly for consistency with LA Redux.
  
 ### Allow to skip songs, time travel sequences, ...
 More an issue of Ages than Seasons. The sequences (for playing the harp, for the actual time travel) are long and not skippable. Making these skippable would be a big improvement. Candidates are playing the harp, the time travel sequence, the season changing sequence, and the animal flute song.
